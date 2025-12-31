@@ -151,3 +151,5 @@ Open browser: `http://localhost:2487/health`
 ✅ **Android App:** Configured to connect to backend on port 2487  
 ✅ **All connections:** Properly set up and ready to use
 
+
+
