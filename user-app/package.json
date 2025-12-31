@@ -3,22 +3,28 @@
     "version": "0.1.0",
     "main": "dist/index.js",
     "scripts": {
+        "predev": "node kill-port.js",
         "dev": "ts-node-dev --respawn src/index.ts",
         "build": "tsc",
         "start": "node dist/index.js",
-        "check-db": "ts-node src/scripts/check-db.ts"
+        "check-db": "ts-node src/scripts/check-db.ts",
+        "kill-port": "node kill-port.js",
+        "dev-clean": "npm run kill-port && npm run dev"
     },
     "dependencies": {
+        "@types/multer": "^2.0.0",
+        "cloudinary": "^2.8.0",
         "cors": "^2.8.5",
         "dotenv": "^16.4.5",
         "express": "^4.19.2",
+        "multer": "^2.0.2",
         "pg": "^8.11.3"
     },
     "devDependencies": {
+        "@types/cors": "^2.8.13",
         "@types/express": "^4.17.21",
         "@types/node": "^20.14.2",
         "@types/pg": "^8.11.5",
-        "@types/cors": "^2.8.13",
         "ts-node-dev": "^2.0.0",
         "typescript": "^5.4.5"
     }
